@@ -143,7 +143,7 @@ Layout:
 ### 5.5 Footer
 - Hairline rule on top. On the 12-column grid: "bleeptools" (1–2), social links (3–4), legal links (5–6), fine print (8–12). Stacks on mobile.
 - Social links as text links, ivory, turning orange on hover: Instagram (https://www.instagram.com/bleeptools/). YouTube and Discord are commented out in the markup until those channels exist.
-- Links: Impressum · Privacy policy (`../legal/imprint-en.html`, `../legal/privacy-en.html`).
+- Links: Impressum · Privacy policy · App privacy (`../legal/imprint-en.html`, `../legal/privacy-en.html`, `privacy/`).
 - Fine print (muted): "© 2026 bleeptools. iPhone, iPad, Mac, GarageBand and Logic are trademarks of Apple Inc."
 
 ## 6. Rebuilt visuals (SVG/CSS)

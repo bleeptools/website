@@ -13,6 +13,7 @@ Status: draft v1, 2026-11-01
 |-------------|---------------------------------------|---------------|
 | `/`         | Holding page: logo and "Coming soon"  | this file, §4 |
 | `/pritoki/` | pritoki landing page                  | `pritoki.md`  |
+| `/pritoki/privacy/` | pritoki app privacy policy (EN `index.html`, DE `de.html`; legal page style) | `pritoki.md` |
 | `/legal/`   | Imprint and privacy policy (EN and DE) | this file, §5 (contents still marked `todo`) |
 
 Each product gets its own folder with its own `index.html`, CSS, JS and images, plus its own spec file in the root (`<product>.md`).
