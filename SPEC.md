@@ -13,6 +13,7 @@ Status: draft v1, 2026-11-01
 |-------------|---------------------------------------|---------------|
 | `/`         | Holding page: logo and "Coming soon"  | this file, §4 |
 | `/pritoki/` | pritoki landing page                  | `pritoki.md`  |
+| `/pritoki/guide/` | pritoki user guide             | `pritoki-guide.md` |
 | `/legal/`   | Imprint and privacy policy (EN and DE) | this file, §5 (contents still marked `todo`) |
 
 Each product gets its own folder with its own `index.html`, CSS, JS and images, plus its own spec file in the root (`<product>.md`).
@@ -31,8 +32,10 @@ Each product gets its own folder with its own `index.html`, CSS, JS and images, 
   img/                  # shared: logo-bleeptools.png, favicon.svg
   legal/                # imprint and privacy policy
   pritoki/              # pritoki landing page, see pritoki.md
+  pritoki/guide/        # pritoki user guide, see pritoki-guide.md
   SPEC.md               # this file
   pritoki.md            # pritoki spec
+  pritoki-guide.md      # pritoki guide spec
   ```
 
 ## 3. Design language
