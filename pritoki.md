@@ -77,7 +77,7 @@ No horizontal scrolling at 320px width.
 ### 5.1 Top bar (ivory)
 - Thin full-width bar, background `--c-ivory`, about 48px tall on mobile.
 - Left: BLEEPTOOLS logo (`../img/logo-bleeptools.png`, 500×191). The dark letters and orange B read well on ivory. Shown at about 28–32px height and linked to the bleeptools home page (`../`).
-- Right (from `md` up): a small "Join the beta" text link. On mobile, nothing else goes in the bar.
+- Right: a small "Guide" text link to `guide/` (always shown), and from `md` up a "Join the beta" text link.
 - Not sticky. It scrolls away with the page.
 
 ### 5.2 Hero
