@@ -35,6 +35,8 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  /* Keep anchor targets clear of the sticky header */
+  scroll-padding-top: 64px;
 }
 
 body {
@@ -114,13 +116,18 @@ a { color: inherit; }
 
 /* ---------- Top bar ---------- */
 
-.topbar { background: var(--c-ivory); }
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--c-ivory);
+}
 
 .topbar__inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 48px;
+  min-height: 56px;
 }
 
 .topbar__logo {
@@ -130,16 +137,9 @@ a { color: inherit; }
 }
 .topbar__logo img { width: auto; height: 28px; }
 
-.topbar__link {
-  display: none;
-  align-items: center;
-  min-height: 44px;
-  color: var(--c-navy);
-  font-size: .875rem;
-  font-weight: 700;
-  text-decoration: none;
-}
-.topbar__link:hover { color: var(--c-accent); }
+/* Apple's minimum on-screen badge height is 40px */
+.topbar__badge { flex-shrink: 0; }
+.appstore-badge.topbar__badge img { width: 120px; height: 40px; }
 
 /* ---------- Hero ---------- */
 
@@ -192,15 +192,15 @@ a { color: inherit; }
   font-size: 1.0625rem;
 }
 
-.hero__ctas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 32px;
-}
-
 .hero__video { margin-top: 32px; }
-.hero__video + .hero__ctas { margin-top: 12px; }
+
+/* Official Apple badge: keep unmodified, only scale */
+.appstore-badge {
+  display: inline-block;
+  line-height: 0;
+  transition: opacity .15s;
+}
+.appstore-badge:hover { opacity: .85; }
 
 .hero__image { margin-top: 64px; }
 .hero__image img { width: 100%; }
@@ -325,19 +325,7 @@ a { color: inherit; }
   font-size: .8125rem;
 }
 
-.signup__beta {
-  margin-top: 32px;
-  padding-top: 12px;
-  border-top: var(--rule);
-  color: var(--c-muted);
-}
-.signup__beta a {
-  color: var(--c-ivory);
-  font-weight: 700;
-  text-decoration: none;
-}
-.signup__consent a:hover,
-.signup__beta a:hover { color: var(--c-accent); }
+.signup__consent a:hover { color: var(--c-accent); }
 
 /* ---------- Footer ---------- */
 
@@ -470,8 +458,6 @@ html:has(.video[open]) { overflow: hidden; }
     --gutter: 24px;
     --col-gap: 24px;
   }
-
-  .topbar__link { display: inline-flex; }
 
   .meta { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 
