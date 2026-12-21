@@ -45,6 +45,7 @@ table { border-collapse: collapse; }
 
 .topbar__nav {
   display: flex;
+  align-items: center;
   gap: 24px;
 }
 .topbar__nav a {
@@ -57,7 +58,6 @@ table { border-collapse: collapse; }
   text-decoration: none;
 }
 .topbar__nav a:hover { color: var(--c-accent); }
-.topbar__beta { display: none !important; }
 
 /* ---------- Guide bar: home link and search ---------- */
 
@@ -593,12 +593,6 @@ table { border-collapse: collapse; }
 .results ul { margin-top: 8px; }
 .gsearch .jump a::after { content: "→"; }
 
-/* ---------- md: 768px ---------- */
-
-@media (min-width: 768px) {
-  .topbar__beta { display: inline-flex !important; }
-}
-
 /* ---------- lg: 1024px ---------- */
 
 @media (min-width: 1024px) {
@@ -617,8 +611,8 @@ table { border-collapse: collapse; }
     grid-column: 1 / span 3;
     grid-row: 1;
     position: sticky;
-    top: 16px;
-    max-height: calc(100vh - 32px);
+    top: 72px; /* below the sticky top bar */
+    max-height: calc(100vh - 88px);
     overflow-y: auto;
     padding-top: 0;
     border-top: 0;

@@ -426,7 +426,7 @@
           <li>pritoki</li>
           <li>User guide</li>
           <li>iPhone, iPad &amp; Mac</li>
-          <li>Draft 2026</li>
+          <li>2026</li>
         </ul>
         <h1 class="ghero__title" id="guide-title" tabindex="-1">guide</h1>
         <div class="grid ghero__row">

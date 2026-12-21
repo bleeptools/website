@@ -253,7 +253,8 @@ a { color: inherit; }
   margin-top: 16px;
 }
 
-.feature__video { margin-top: 20px; }
+.feature__video,
+.feature__cta { margin-top: 20px; }
 
 .feature__visual {
   grid-column: 1 / -1;
