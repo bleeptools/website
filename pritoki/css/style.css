@@ -253,8 +253,14 @@ a { color: inherit; }
   margin-top: 16px;
 }
 
-.feature__video,
-.feature__cta { margin-top: 20px; }
+.feature__video { margin-top: 20px; }
+
+.feature__link {
+  color: var(--c-ivory);
+  font-weight: 700;
+  text-decoration: none;
+}
+.feature__link:hover { color: var(--c-accent); }
 
 .feature__visual {
   grid-column: 1 / -1;
@@ -263,6 +269,7 @@ a { color: inherit; }
 
 .feature__img { width: 100%; max-width: 320px; }
 .feature__img--groove { max-width: 280px; }
+.feature__img--phone { max-width: 240px; border-radius: 12px; }
 
 /* Tall pitch faders: crop from the top on small screens */
 .feature__img--tall {
